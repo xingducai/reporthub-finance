@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<OfficeApp xmlns="http://schemas.microsoft.com/office/appforoffice/1.1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:bt="http://schemas.microsoft.com/office/officeappbasictypes/1.0" xmlns:ov="http://schemas.microsoft.com/office/taskpaneappversionoverrides" xsi:type="TaskPaneApp">
+  <Id>438cfaff-6051-49f0-bdc6-7f63c45433a2</Id>
+  <Version>1.0.0.0</Version>
+  <ProviderName>Xingdu Cai</ProviderName>
+  <DefaultLocale>en-US</DefaultLocale>
+  <DisplayName DefaultValue="ReportHub"/>
+  <Description DefaultValue="Turn Excel ranges into executive HTML and print-ready PDF reports 100% locally with zero cloud upload."/>
+  <IconUrl DefaultValue="https://xingducai.github.io/reporthub-finance/assets/icon-32.png"/>
+  <HighResolutionIconUrl DefaultValue="https://xingducai.github.io/reporthub-finance/assets/icon-64.png"/>
+  <SupportUrl DefaultValue="https://xingducai.github.io/reporthub-finance/support.html"/>
+  <AppDomains>
+    <AppDomain>https://xingducai.github.io</AppDomain>
+    <AppDomain>https://xingdu.gumroad.com</AppDomain>
+  </AppDomains>
+  <Hosts>
+    <Host Name="Workbook"/>
+  </Hosts>
+  <DefaultSettings>
+    <SourceLocation DefaultValue="https://xingducai.github.io/reporthub-finance/taskpane.html"/>
+  </DefaultSettings>
+  <Permissions>ReadWriteDocument</Permissions>
+  <VersionOverrides xmlns="http://schemas.microsoft.com/office/taskpaneappversionoverrides" xsi:type="VersionOverridesV1_0">
+    <Hosts>
+      <Host xsi:type="Workbook">
+        <DesktopFormFactor>
+          <GetStarted>
+            <Title resid="GetStarted.Title"/>
+            <Description resid="GetStarted.Description"/>
+            <LearnMoreUrl resid="GetStarted.LearnMoreUrl"/>
+          </GetStarted>
+          <FunctionFile resid="Commands.Url"/>
+          <ExtensionPoint xsi:type="PrimaryCommandSurface">
+            <OfficeTab id="TabHome">
+              <Group id="CommandsGroup">
+                <Label resid="CommandsGroup.Label"/>
+                <Icon>
+                  <bt:Image size="16" resid="Icon.16x16"/>
+                  <bt:Image size="32" resid="Icon.32x32"/>
+                  <bt:Image size="80" resid="Icon.80x80"/>
+                </Icon>
+                <Control xsi:type="Button" id="TaskpaneButton">
+                  <Label resid="TaskpaneButton.Label"/>
+                  <Supertip>
+                    <Title resid="TaskpaneButton.Label"/>
+                    <Description resid="TaskpaneButton.Tooltip"/>
+                  </Supertip>
+                  <Icon>
+                    <bt:Image size="16" resid="Icon.16x16"/>
+                    <bt:Image size="32" resid="Icon.32x32"/>
+                    <bt:Image size="80" resid="Icon.80x80"/>
+                  </Icon>
+                  <Action xsi:type="ShowTaskpane">
+                    <TaskpaneId>ButtonId1</TaskpaneId>
+                    <SourceLocation resid="Taskpane.Url"/>
+                  </Action>
+                </Control>
+              </Group>
+            </OfficeTab>
+          </ExtensionPoint>
+        </DesktopFormFactor>
+      </Host>
+    </Hosts>
+    <Resources>
+      <bt:Images>
+        <bt:Image id="Icon.16x16" DefaultValue="https://xingducai.github.io/reporthub-finance/assets/icon-16.png"/>
+        <bt:Image id="Icon.32x32" DefaultValue="https://xingducai.github.io/reporthub-finance/assets/icon-32.png"/>
+        <bt:Image id="Icon.80x80" DefaultValue="https://xingducai.github.io/reporthub-finance/assets/icon-80.png"/>
+      </bt:Images>
+      <bt:Urls>
+        <bt:Url id="GetStarted.LearnMoreUrl" DefaultValue="https://xingducai.github.io/reporthub-finance/support.html"/>
+        <bt:Url id="Commands.Url" DefaultValue="https://xingducai.github.io/reporthub-finance/commands.html"/>
+        <bt:Url id="Taskpane.Url" DefaultValue="https://xingducai.github.io/reporthub-finance/taskpane.html"/>
+      </bt:Urls>
+      <bt:ShortStrings>
+        <bt:String id="GetStarted.Title" DefaultValue="ReportHub — Instant Executive Reports"/>
+        <bt:String id="CommandsGroup.Label" DefaultValue="ReportHub"/>
+        <bt:String id="TaskpaneButton.Label" DefaultValue="Open ReportHub"/>
+      </bt:ShortStrings>
+      <bt:LongStrings>
+        <bt:String id="GetStarted.Description" DefaultValue="Click 'Open ReportHub' on the HOME tab to generate interactive HTML and print-ready PDF reports locally."/>
+        <bt:String id="TaskpaneButton.Tooltip" DefaultValue="Turn your active Excel selection into an offline HTML or PDF report with zero cloud upload."/>
+      </bt:LongStrings>
+    </Resources>
+  </VersionOverrides>
+</OfficeApp>
