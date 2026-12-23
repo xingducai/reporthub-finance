@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1"/>
 <title>ReportHub — Institutional HTML &amp; PDF Reports for Excel</title>
 <style>
-:root{--bg:#f4f6fa;--surf:#fff;--sub:#f8fafc;--bdr:#e2e8f0;--txt:#0f172a;--mut:#475569;--navy:#1b365d;--navy2:#2c5282;--slate:#94a3b8;--mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+:root{--bg:#ffffff;--surf:#fff;--sub:#f8fafc;--bdr:#e2e8f0;--txt:#0f172a;--mut:#475569;--navy:#1b365d;--navy2:#2c5282;--slate:#94a3b8;--mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
 *{box-sizing:border-box}html,body{margin:0;padding:0;background:var(--bg);color:var(--txt);font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;line-height:1.55}
 a{color:inherit;text-decoration:none}
 .nav{background:var(--surf);border-bottom:1px solid var(--bdr);position:sticky;top:0;z-index:10}
@@ -17,7 +17,7 @@ a{color:inherit;text-decoration:none}
 .nav-links a:hover{color:var(--navy)}
 .btn{display:inline-flex;align-items:center;justify-content:center;padding:10px 18px;font-size:13px;font-weight:700;border:1px solid var(--navy);color:var(--navy);background:var(--surf);cursor:pointer;transition:all .12s}
 .btn:hover{background:var(--sub)}.btn.pri{background:var(--navy);color:#fff}.btn.pri:hover{background:var(--navy2);border-color:var(--navy2)}.btn.sm{padding:7px 13px;font-size:12px}
-.hero{padding:48px 0 36px;display:grid;grid-template-columns:1.08fr .92fr;gap:36px;align-items:center}
+.hero-band{background:radial-gradient(900px 420px at 85% 10%,rgba(27,54,93,.06),transparent 70%),linear-gradient(180deg,#fff 0%,#fbfcfe 100%);border-bottom:1px solid var(--bdr)}.sec-alt{background:#f8fafc;border-bottom:1px solid var(--bdr)}.ft-band{background:#f8fafc;border-top:1px solid var(--bdr)}.hero{padding:52px 0 44px;display:grid;grid-template-columns:1.08fr .92fr;gap:36px;align-items:center}
 .pill{display:inline-block;padding:4px 10px;background:rgba(27,54,93,.08);color:var(--navy);font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;margin-bottom:14px}
 h1{margin:0 0 14px;font-size:38px;line-height:1.15;letter-spacing:-.025em;color:#0b1324}
 .lead{margin:0 0 22px;font-size:15.5px;color:var(--mut);max-width:520px}
@@ -47,7 +47,7 @@ h1{margin:0 0 14px;font-size:38px;line-height:1.15;letter-spacing:-.025em;color:
 .p-tag{font-size:10px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--navy)}
 .p-num{font-size:32px;font-weight:800;font-family:var(--mono);margin:6px 0 4px}.p-num span{font-size:13px;font-weight:500;color:var(--mut)}
 .p-ul{margin:14px 0 20px;padding-left:18px;font-size:13.5px;color:#334155}.p-ul li{margin-bottom:6px}
-.ft{margin-top:24px;padding:22px 0 36px;border-top:1px solid var(--bdr);display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;font-size:12.5px;color:var(--mut)}
+.ft{padding:24px 0 32px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;font-size:12.5px;color:var(--mut)}
 .ft-links{display:flex;gap:18px;flex-wrap:wrap}.ft-links a:hover{color:var(--navy);text-decoration:underline}
 @media(max-width:860px){.hero,.grid3,.price-grid{grid-template-columns:1fr}h1{font-size:29px}.nav-links{display:none}}
 </style>
@@ -59,7 +59,7 @@ h1{margin:0 0 14px;font-size:38px;line-height:1.15;letter-spacing:-.025em;color:
   <a class="btn pri sm" href="./taskpane.html">Open Web Workspace &rarr;</a>
 </div></nav>
 
-<main class="wrap">
+<div class="hero-band"><div class="wrap">
   <section class="hero">
     <div>
       <div class="pill">Excel Add-In &amp; Offline Web Workspace</div>
@@ -83,12 +83,12 @@ h1{margin:0 0 14px;font-size:38px;line-height:1.15;letter-spacing:-.025em;color:
       </div>
       <div class="m-ch">
         <div class="m-pn"><div class="m-pt">Variance Impact</div>
-          <svg viewBox="0 0 210 74" style="width:100%;height:auto;display:block">
-            <line x1="95" y1="2" x2="95" y2="70" stroke="#e2e8f0"/>
-            <text x="90" y="13" text-anchor="end" font-size="8" fill="#334155">North America</text><rect x="95" y="6" width="82" height="8" fill="#1b365d"/>
-            <text x="90" y="29" text-anchor="end" font-size="8" fill="#334155">Partner Channels</text><rect x="95" y="22" width="48" height="8" fill="#1b365d"/>
-            <text x="90" y="45" text-anchor="end" font-size="8" fill="#334155">APAC Commercial</text><rect x="61" y="38" width="34" height="8" fill="#94a3b8"/>
-            <text x="90" y="61" text-anchor="end" font-size="8" fill="#334155">LATAM Expansion</text><rect x="66" y="54" width="29" height="8" fill="#94a3b8"/>
+          <svg viewBox="0 0 220 74" style="width:100%;height:auto;display:block">
+            <line x1="126" y1="2" x2="126" y2="70" stroke="#cbd5e1"/>
+            <text x="84" y="13" text-anchor="end" font-size="8" fill="#334155">North America</text><rect x="126" y="6" width="84" height="8" fill="#1b365d"/>
+            <text x="84" y="29" text-anchor="end" font-size="8" fill="#334155">Partner Channels</text><rect x="126" y="22" width="50" height="8" fill="#1b365d"/>
+            <text x="84" y="45" text-anchor="end" font-size="8" fill="#334155">APAC Commercial</text><rect x="94" y="38" width="32" height="8" fill="#94a3b8"/>
+            <text x="84" y="61" text-anchor="end" font-size="8" fill="#334155">LATAM Expansion</text><rect x="99" y="54" width="27" height="8" fill="#94a3b8"/>
           </svg>
         </div>
         <div class="m-pn"><div class="m-pt">Mix Donut</div>
@@ -113,7 +113,7 @@ h1{margin:0 0 14px;font-size:38px;line-height:1.15;letter-spacing:-.025em;color:
     </div>
   </section>
 
-  <section id="features" class="sec">
+  </div></div><div class="sec-alt"><div class="wrap"><section id="features" class="sec">
     <div class="sec-h"><h2>Built for Finance, Operations &amp; Executive Reporting</h2><span>Pure CSS / SVG &middot; Zero Telemetry</span></div>
     <div class="grid3">
       <div class="card"><h3>3 Institutional Templates</h3><p>Switch cleanly between Executive Summary, Expense Breakdown (Pareto), and Ranking Board with Wall Street Navy monochrome hierarchy.</p></div>
@@ -122,7 +122,7 @@ h1{margin:0 0 14px;font-size:38px;line-height:1.15;letter-spacing:-.025em;color:
     </div>
   </section>
 
-  <section id="pricing" class="sec">
+  </div></div><div class="wrap"><section id="pricing" class="sec">
     <div class="sec-h"><h2>Simple, Transparent Pricing</h2><span>Offline RSA-2048 Key &middot; No Account Needed</span></div>
     <div class="price-grid">
       <div class="p-card">
@@ -154,7 +154,7 @@ h1{margin:0 0 14px;font-size:38px;line-height:1.15;letter-spacing:-.025em;color:
     </div>
   </section>
 
-  <footer class="ft">
+  </div><div class="ft-band"><div class="wrap"><footer class="ft">
     <div class="ft-links">
       <a href="./taskpane.html">Web Workspace</a>
       <a href="./support.html">Support &amp; Quickstart</a>
@@ -163,6 +163,6 @@ h1{margin:0 0 14px;font-size:38px;line-height:1.15;letter-spacing:-.025em;color:
     </div>
     <div>&copy; Xingdu Cai &middot; 100% Local Processing</div>
   </footer>
-</main>
+</div></div>
 </body>
 </html>
