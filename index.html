@@ -35,7 +35,18 @@ h1{margin:0 0 14px;font-size:38px;line-height:1.15;letter-spacing:-.025em;color:
 .m-tbl{width:100%;border-collapse:collapse;font-size:10px;font-family:var(--mono)}
 .m-tbl th{text-align:left;font-size:8.5px;color:var(--mut);border-top:1px solid #0f172a;border-bottom:1px solid #0f172a;padding:4px 4px}
 .m-tbl td{padding:4px 4px;border-bottom:1px solid #f1f5f9}.m-tbl .num{text-align:right}
-.sec{padding:26px 0}
+.band-dark{background:#0f172a;color:#e2e8f0;border-top:1px solid #1e293b;border-bottom:1px solid #1e293b}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;padding:24px 0}
+.st-v{font-size:20px;font-weight:800;font-family:var(--mono);color:#fff;letter-spacing:-.02em}
+.st-l{font-size:11.5px;color:#94a3b8;margin-top:3px}
+.sec-w{background:#fff;border-bottom:1px solid var(--bdr)}
+.tpl-card{background:#fff;border:1px solid var(--bdr);padding:16px 18px;display:flex;flex-direction:column;gap:12px;transition:border-color .15s,box-shadow .15s}
+.tpl-card:hover{border-color:var(--navy);box-shadow:0 10px 26px rgba(27,54,93,.08)}
+.tpl-shot{background:#f8fafc;border:1px solid var(--bdr);padding:10px;height:108px;display:flex;align-items:center;justify-content:center}
+.tpl-meta{display:flex;justify-content:space-between;align-items:center;margin-bottom:4px}
+.tpl-tag{font-size:9.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--navy);background:rgba(27,54,93,.08);padding:2px 7px}
+.tpl-card h3{margin:0;font-size:15px}.tpl-card p{margin:0;font-size:13px;color:var(--mut)}
+@media(max-width:860px){.stats{grid-template-columns:1fr 1fr}}.sec{padding:26px 0}
 .sec-h{display:flex;justify-content:space-between;align-items:flex-end;margin-bottom:16px;border-bottom:1px solid var(--bdr);padding-bottom:8px}
 .sec-h h2{margin:0;font-size:20px;letter-spacing:-.01em}.sec-h span{font-size:12px;color:var(--mut);font-family:var(--mono)}
 .grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
@@ -50,6 +61,7 @@ h1{margin:0 0 14px;font-size:38px;line-height:1.15;letter-spacing:-.025em;color:
 .ft{padding:24px 0 32px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;font-size:12.5px;color:var(--mut)}
 .ft-links{display:flex;gap:18px;flex-wrap:wrap}.ft-links a:hover{color:var(--navy);text-decoration:underline}
 @media(max-width:860px){.hero,.grid3,.price-grid{grid-template-columns:1fr}h1{font-size:29px}.nav-links{display:none}}
+.sec-p{background:#f8fafc;border-bottom:1px solid var(--bdr)}
 </style>
 </head>
 <body>
@@ -113,16 +125,29 @@ h1{margin:0 0 14px;font-size:38px;line-height:1.15;letter-spacing:-.025em;color:
     </div>
   </section>
 
-  </div></div><div class="sec-alt"><div class="wrap"><section id="features" class="sec">
-    <div class="sec-h"><h2>Built for Finance, Operations &amp; Executive Reporting</h2><span>Pure CSS / SVG &middot; Zero Telemetry</span></div>
-    <div class="grid3">
-      <div class="card"><h3>3 Institutional Templates</h3><p>Switch cleanly between Executive Summary, Expense Breakdown (Pareto), and Ranking Board with Wall Street Navy monochrome hierarchy.</p></div>
-      <div class="card"><h3>Interactive HTML &amp; True PDF</h3><p>Export standalone offline HTML (instant search, column sorting, CSV export, dark/light toggle) or A4 landscape PDF with Page X of Y.</p></div>
-      <div class="card"><h3>Deterministic Data Engine</h3><p>Automatically strips leading metadata headers and total/subtotal rows to prevent double-counting, and parses accounting negatives like ($1,200).</p></div>
+  </div></div><div class="band-dark"><div class="wrap"><div class="stats">
+  <div><div class="st-v">0 KB Uploaded</div><div class="st-l">100% browser &amp; WebView memory</div></div>
+  <div><div class="st-v">0% AI Hallucination</div><div class="st-l">Deterministic math, auto total-row strip</div></div>
+  <div><div class="st-v">HTML + A4 PDF</div><div class="st-l">Offline search/sort &amp; native Page X of Y</div></div>
+  <div><div class="st-v">RSA-2048 Offline</div><div class="st-l">Zero-backend PRO license verification</div></div>
+</div></div></div>
+<div class="sec-w"><div class="wrap"><section id="features" class="sec">
+  <div class="sec-h"><h2>3 Institutional Templates — Zero Manual Mapping</h2><span>Wall Street Navy &middot; Pure CSS / SVG</span></div>
+  <div class="grid3">
+    <div class="tpl-card">
+      <div class="tpl-shot"><svg viewBox="0 0 220 82" style="width:100%;height:100%"><rect x="2" y="2" width="68" height="18" fill="#fff" stroke="#cbd5e1"/><rect x="2" y="2" width="68" height="3" fill="#1b365d"/><rect x="76" y="2" width="68" height="18" fill="#fff" stroke="#cbd5e1"/><rect x="76" y="2" width="68" height="3" fill="#1b365d"/><rect x="150" y="2" width="68" height="18" fill="#fff" stroke="#cbd5e1"/><rect x="150" y="2" width="68" height="3" fill="#1b365d"/><rect x="2" y="26" width="132" height="54" fill="#fff" stroke="#cbd5e1"/><rect x="68" y="34" width="52" height="6" fill="#1b365d"/><rect x="68" y="45" width="36" height="6" fill="#1b365d"/><rect x="42" y="56" width="26" height="6" fill="#94a3b8"/><rect x="48" y="67" width="20" height="6" fill="#94a3b8"/><rect x="140" y="26" width="78" height="54" fill="#fff" stroke="#cbd5e1"/><circle cx="179" cy="53" r="16" fill="none" stroke="#e2e8f0" stroke-width="6"/><circle cx="179" cy="53" r="16" fill="none" stroke="#1b365d" stroke-width="6" stroke-dasharray="52 100" transform="rotate(-90 179 53)"/></svg></div>
+      <div><div class="tpl-meta"><h3>Executive Summary</h3><span class="tpl-tag">Default</span></div><p>KPI cards, diverging variance impact bars, category mix donut, and deterministic audit callouts.</p></div>
     </div>
-  </section>
-
-  </div></div><div class="wrap"><section id="pricing" class="sec">
+    <div class="tpl-card">
+      <div class="tpl-shot"><svg viewBox="0 0 220 82" style="width:100%;height:100%"><rect x="2" y="3" width="92" height="10" fill="#1b365d"/><rect x="95" y="3" width="48" height="10" fill="#2c5282"/><rect x="144" y="3" width="38" height="10" fill="#4a739e"/><rect x="183" y="3" width="35" height="10" fill="#94a3b8"/><rect x="2" y="19" width="216" height="32" fill="#fff" stroke="#cbd5e1"/><rect x="46" y="25" width="120" height="4" fill="#94a3b8"/><rect x="46" y="30" width="144" height="4" fill="#1b365d"/><rect x="46" y="39" width="84" height="4" fill="#94a3b8"/><rect x="46" y="44" width="92" height="4" fill="#1b365d"/><rect x="2" y="56" width="50" height="24" fill="#fff" stroke="#cbd5e1"/><rect x="57" y="56" width="50" height="24" fill="#fff" stroke="#cbd5e1"/><rect x="112" y="56" width="50" height="24" fill="#fff" stroke="#cbd5e1"/><rect x="167" y="56" width="51" height="24" fill="#fff" stroke="#cbd5e1"/></svg></div>
+      <div><div class="tpl-meta"><h3>Expense Breakdown</h3><span class="tpl-tag">Pareto</span></div><p>Stacked proportion mix, Top-3 Pareto concentration, Budget vs Actual paired bars, and group cards.</p></div>
+    </div>
+    <div class="tpl-card">
+      <div class="tpl-shot"><svg viewBox="0 0 220 82" style="width:100%;height:100%"><rect x="2" y="3" width="68" height="30" fill="#fff" stroke="#cbd5e1"/><rect x="2" y="3" width="68" height="3" fill="#1b365d"/><rect x="8" y="24" width="54" height="3" fill="#1b365d"/><rect x="76" y="3" width="68" height="30" fill="#fff" stroke="#cbd5e1"/><rect x="76" y="3" width="68" height="3" fill="#4a739e"/><rect x="82" y="24" width="40" height="3" fill="#4a739e"/><rect x="150" y="3" width="68" height="30" fill="#fff" stroke="#cbd5e1"/><rect x="150" y="3" width="68" height="3" fill="#94a3b8"/><rect x="156" y="24" width="30" height="3" fill="#94a3b8"/><rect x="2" y="38" width="216" height="42" fill="#fff" stroke="#cbd5e1"/><line x1="110" y1="41" x2="110" y2="77" stroke="#cbd5e1"/><rect x="110" y="44" width="84" height="5" fill="#1b365d"/><rect x="110" y="52" width="50" height="5" fill="#1b365d"/><rect x="74" y="60" width="36" height="5" fill="#94a3b8"/><rect x="52" y="68" width="58" height="5" fill="#94a3b8"/></svg></div>
+      <div><div class="tpl-meta"><h3>Ranking Board</h3><span class="tpl-tag">Rank</span></div><p>Top-3 podium hierarchy, outperformance spread vs mean centerline, and ranked Booktabs leaderboard.</p></div>
+    </div>
+  </div>
+</section></div></div><div class="sec-p"><div class="wrap"><section id="pricing" class="sec">
     <div class="sec-h"><h2>Simple, Transparent Pricing</h2><span>Offline RSA-2048 Key &middot; No Account Needed</span></div>
     <div class="price-grid">
       <div class="p-card">
@@ -154,7 +179,7 @@ h1{margin:0 0 14px;font-size:38px;line-height:1.15;letter-spacing:-.025em;color:
     </div>
   </section>
 
-  </div><div class="ft-band"><div class="wrap"><footer class="ft">
+  </div></div><div class="ft-band"><div class="wrap"><footer class="ft">
     <div class="ft-links">
       <a href="./taskpane.html">Web Workspace</a>
       <a href="./support.html">Support &amp; Quickstart</a>
