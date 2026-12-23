@@ -4,7 +4,7 @@
   <Version>1.0.0.0</Version>
   <ProviderName>Xingdu Cai</ProviderName>
   <DefaultLocale>en-US</DefaultLocale>
-  <DisplayName DefaultValue="ReportHub"/>
+  <DisplayName DefaultValue="ReportHub Finance"/>
   <Description DefaultValue="Turn Excel ranges into executive HTML and print-ready PDF reports 100% locally with zero cloud upload."/>
   <IconUrl DefaultValue="https://xingducai.github.io/reporthub-finance/assets/icon-32.png"/>
   <HighResolutionIconUrl DefaultValue="https://xingducai.github.io/reporthub-finance/assets/icon-64.png"/>
@@ -73,8 +73,8 @@
         <bt:Url id="Taskpane.Url" DefaultValue="https://xingducai.github.io/reporthub-finance/taskpane.html"/>
       </bt:Urls>
       <bt:ShortStrings>
-        <bt:String id="GetStarted.Title" DefaultValue="ReportHub — Instant Executive Reports"/>
-        <bt:String id="CommandsGroup.Label" DefaultValue="ReportHub"/>
+        <bt:String id="GetStarted.Title" DefaultValue="ReportHub Finance — Instant Executive Reports"/>
+        <bt:String id="CommandsGroup.Label" DefaultValue="ReportHub Finance"/>
         <bt:String id="TaskpaneButton.Label" DefaultValue="Open ReportHub"/>
       </bt:ShortStrings>
       <bt:LongStrings>
